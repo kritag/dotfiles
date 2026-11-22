@@ -169,6 +169,15 @@ hl.window_rule({
 })
 
 hl.window_rule({
+	name = "wow",
+	match = {
+		class = "^steam_app_3398593901$",
+		title = "^World of Warcraft$",
+	},
+	workspace = "9 silent",
+})
+
+hl.window_rule({
 	match = { content = "game" },
 	workspace = "8 silent",
 	no_blur = true,
