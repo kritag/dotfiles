@@ -51,6 +51,9 @@
     ~/.config/spicetify/Themes:
       glob: true
       path: config/spicetify/Themes/*
+    ~/.config/spotifast/themes/:
+      glob: true
+      path: config/spotifast/themes/*
     ~/.config/tinted-theming/tinty/:
       glob: true
       path: config/tinty/*
