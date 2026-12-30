@@ -1,7 +1,7 @@
 {
   "currentThemeName": "custom",
   "currentThemeCategory": "registry",
-  "customThemeFile": "~/.config/dms/themes/everforest/theme.json",
+  "customThemeFile": "~/.config/dms/themes/catppuccin/theme.json",
   "registryThemeVariants": {
     "everforest": "hard",
     "gruvboxMaterial": "hard",

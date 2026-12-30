@@ -10,7 +10,7 @@ setopt APPEND_HISTORY EXTENDED_HISTORY HIST_EXPIRE_DUPS_FIRST HIST_FIND_NO_DUPS 
   HIST_IGNORE_ALL_DUPS HIST_IGNORE_SPACE HIST_REDUCE_BLANKS HIST_SAVE_NO_DUPS HIST_VERIFY SHARE_HISTORY
 
 # LS_COLORS from vivid, cached. Rebuilt when the theme file is newer; themeSwitch.sh edits the path and deletes the cache.
-_vivid_theme=~/.config/vivid/themes/everforest.yaml
+_vivid_theme=catppuccin-mocha
 _ls_colors_cache="$ZSH_CACHE_DIR/ls_colors"
 if [[ ! -s $_ls_colors_cache || $_vivid_theme -nt $_ls_colors_cache ]]; then
   vivid generate $_vivid_theme >$_ls_colors_cache.tmp && mv $_ls_colors_cache.tmp $_ls_colors_cache || rm -f $_ls_colors_cache.tmp
